@@ -1,6 +1,6 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-02T00:42:03.939127+00:00",
+  "updated_at": "2026-12-03T05:53:44.942144+00:00",
   "profile": {
     "public_repos": 136,
     "followers": 267,
@@ -11,7 +11,7 @@
     "contributions_last_year": 3
   },
   "repo_count": 6,
-  "total_stars": 101584,
+  "total_stars": 101366,
   "repos": [
     {
       "name": "pgmq",
@@ -20,7 +20,7 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5425,
+      "stargazers_count": 5427,
       "forks_count": 148,
       "open_issues_count": 29,
       "topics": [
@@ -28,7 +28,7 @@
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-01T15:00:57Z",
+      "updated_at": "2026-12-02T07:06:42Z",
       "archived": false,
       "fork": false
     },
@@ -39,13 +39,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 78516,
-      "forks_count": 36499,
-      "open_issues_count": 9390,
+      "stargazers_count": 78226,
+      "forks_count": 36494,
+      "open_issues_count": 9404,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-01T23:13:57Z",
+      "updated_at": "2026-12-03T04:42:25Z",
       "archived": false,
       "fork": false
     },
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 13864,
-      "forks_count": 1731,
-      "open_issues_count": 89,
+      "stargazers_count": 13933,
+      "forks_count": 1745,
+      "open_issues_count": 81,
       "topics": [
         "ai",
         "assistant",
@@ -72,7 +72,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-02T00:35:13Z",
+      "updated_at": "2026-12-03T04:14:03Z",
       "archived": false,
       "fork": false
     },
@@ -83,13 +83,13 @@
       "html_url": "https://github.com/resemble-ai/Perth",
       "description": "Open Audio Watermarking Tool",
       "language": "Python",
-      "stargazers_count": 547,
+      "stargazers_count": 548,
       "forks_count": 51,
       "open_issues_count": 11,
       "topics": [],
       "homepage": "",
       "created_at": "2025-05-09T09:31:43Z",
-      "updated_at": "2026-11-23T06:28:29Z",
+      "updated_at": "2026-12-02T14:10:15Z",
       "archived": false,
       "fork": false
     },
@@ -121,8 +121,8 @@
       "description": "Messaging library for Python.",
       "language": "Python",
       "stargazers_count": 3159,
-      "forks_count": 1119,
-      "open_issues_count": 245,
+      "forks_count": 1120,
+      "open_issues_count": 246,
       "topics": [
         "celery",
         "kombu",

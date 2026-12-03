@@ -1,8 +1,18 @@
 [
   {
     "day": "2026-12-01",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-12-01",
     "version": "0.2.1",
-    "downloads": 1
+    "downloads": 2
+  },
+  {
+    "day": "2026-12-01",
+    "version": "0.2.2",
+    "downloads": 2
   },
   {
     "day": "2026-11-29",
