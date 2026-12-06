@@ -1,9 +1,9 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-05T14:53:41.518995+00:00",
+  "updated_at": "2026-12-06T14:52:49.093193+00:00",
   "profile": {
     "public_repos": 136,
-    "followers": 267,
+    "followers": 268,
     "following": 390,
     "created_at": "2014-12-15T16:59:17Z",
     "avatar_url": "https://avatars.githubusercontent.com/u/10198108?v=4",
@@ -11,7 +11,7 @@
     "contributions_last_year": 3
   },
   "repo_count": 6,
-  "total_stars": 101120,
+  "total_stars": 101206,
   "repos": [
     {
       "name": "pgmq",
@@ -20,7 +20,7 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5427,
+      "stargazers_count": 5428,
       "forks_count": 149,
       "open_issues_count": 31,
       "topics": [
@@ -28,7 +28,7 @@
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-05T00:15:55Z",
+      "updated_at": "2026-12-06T01:22:44Z",
       "archived": false,
       "fork": false
     },
@@ -39,13 +39,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 77952,
-      "forks_count": 36515,
-      "open_issues_count": 9414,
+      "stargazers_count": 78026,
+      "forks_count": 36520,
+      "open_issues_count": 9305,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-05T14:32:30Z",
+      "updated_at": "2026-12-06T14:33:52Z",
       "archived": false,
       "fork": false
     },
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 13960,
-      "forks_count": 1754,
-      "open_issues_count": 85,
+      "stargazers_count": 13971,
+      "forks_count": 1756,
+      "open_issues_count": 89,
       "topics": [
         "ai",
         "assistant",
@@ -72,7 +72,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-05T10:51:54Z",
+      "updated_at": "2026-12-06T14:44:32Z",
       "archived": false,
       "fork": false
     },
@@ -121,8 +121,8 @@
       "description": "Messaging library for Python.",
       "language": "Python",
       "stargazers_count": 3159,
-      "forks_count": 1119,
-      "open_issues_count": 246,
+      "forks_count": 1121,
+      "open_issues_count": 247,
       "topics": [
         "celery",
         "kombu",
