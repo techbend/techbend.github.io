@@ -1,6 +1,6 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-12T21:15:18.170636+00:00",
+  "updated_at": "2026-12-13T20:36:21.473167+00:00",
   "profile": {
     "public_repos": 137,
     "followers": 272,
@@ -11,7 +11,7 @@
     "contributions_last_year": 4
   },
   "repo_count": 6,
-  "total_stars": 101130,
+  "total_stars": 101134,
   "repos": [
     {
       "name": "pgmq",
@@ -20,7 +20,7 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5442,
+      "stargazers_count": 5441,
       "forks_count": 150,
       "open_issues_count": 32,
       "topics": [
@@ -28,7 +28,7 @@
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-12T19:06:49Z",
+      "updated_at": "2026-12-13T19:28:24Z",
       "archived": false,
       "fork": false
     },
@@ -39,13 +39,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 77934,
-      "forks_count": 36423,
-      "open_issues_count": 9333,
+      "stargazers_count": 77937,
+      "forks_count": 36431,
+      "open_issues_count": 9305,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-12T21:00:26Z",
+      "updated_at": "2026-12-13T16:05:42Z",
       "archived": false,
       "fork": false
     },
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 13971,
+      "stargazers_count": 13974,
       "forks_count": 1736,
-      "open_issues_count": 97,
+      "open_issues_count": 102,
       "topics": [
         "ai",
         "assistant",
@@ -72,7 +72,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-12T18:58:00Z",
+      "updated_at": "2026-12-13T10:51:42Z",
       "archived": false,
       "fork": false
     },
@@ -120,9 +120,9 @@
       "html_url": "https://github.com/celery/kombu",
       "description": "Messaging library for Python.",
       "language": "Python",
-      "stargazers_count": 3159,
+      "stargazers_count": 3158,
       "forks_count": 1132,
-      "open_issues_count": 271,
+      "open_issues_count": 273,
       "topics": [
         "celery",
         "kombu",
@@ -138,7 +138,7 @@
       ],
       "homepage": "http://kombu.readthedocs.org/",
       "created_at": "2010-06-23T10:10:24Z",
-      "updated_at": "2026-12-09T18:09:20Z",
+      "updated_at": "2026-12-13T05:55:13Z",
       "archived": false,
       "fork": false
     }
