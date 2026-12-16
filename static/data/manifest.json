@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:43:58.078976+00:00",
+  "updated_at": "2026-12-16T16:28:43.848800+00:00",
   "public_repos": 137,
   "contributions_last_year": 4,
   "pinned_projects": [
@@ -10,7 +10,7 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5448,
+      "stargazers_count": 5449,
       "forks_count": 151,
       "open_issues_count": 32,
       "topics": [
@@ -18,7 +18,7 @@
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-16T00:48:33Z",
+      "updated_at": "2026-12-16T13:10:01Z",
       "archived": false,
       "fork": false
     },
@@ -29,13 +29,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 76774,
-      "forks_count": 36425,
-      "open_issues_count": 9276,
+      "stargazers_count": 76785,
+      "forks_count": 36429,
+      "open_issues_count": 9267,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-15T23:35:00Z",
+      "updated_at": "2026-12-16T14:29:25Z",
       "archived": false,
       "fork": false
     },
@@ -47,8 +47,8 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "stargazers_count": 13980,
-      "forks_count": 1728,
-      "open_issues_count": 106,
+      "forks_count": 1732,
+      "open_issues_count": 108,
       "topics": [
         "ai",
         "assistant",
@@ -111,8 +111,8 @@
       "description": "Messaging library for Python.",
       "language": "Python",
       "stargazers_count": 3158,
-      "forks_count": 1139,
-      "open_issues_count": 274,
+      "forks_count": 1142,
+      "open_issues_count": 278,
       "topics": [
         "celery",
         "kombu",
