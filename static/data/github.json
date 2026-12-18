@@ -1,6 +1,6 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-17T12:04:14.052281+00:00",
+  "updated_at": "2026-12-18T11:45:42.350486+00:00",
   "profile": {
     "public_repos": 137,
     "followers": 270,
@@ -11,7 +11,7 @@
     "contributions_last_year": 4
   },
   "repo_count": 6,
-  "total_stars": 100018,
+  "total_stars": 100048,
   "repos": [
     {
       "name": "pgmq",
@@ -39,13 +39,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 76804,
-      "forks_count": 36081,
-      "open_issues_count": 9221,
+      "stargazers_count": 76828,
+      "forks_count": 36083,
+      "open_issues_count": 9235,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-17T10:51:40Z",
+      "updated_at": "2026-12-18T11:00:50Z",
       "archived": false,
       "fork": false
     },
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 13980,
-      "forks_count": 1726,
-      "open_issues_count": 105,
+      "stargazers_count": 13985,
+      "forks_count": 1725,
+      "open_issues_count": 103,
       "topics": [
         "ai",
         "assistant",
@@ -72,7 +72,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-17T08:27:20Z",
+      "updated_at": "2026-12-18T03:45:18Z",
       "archived": false,
       "fork": false
     },
@@ -89,7 +89,7 @@
       "topics": [],
       "homepage": "",
       "created_at": "2025-05-09T09:31:43Z",
-      "updated_at": "2026-12-07T07:50:47Z",
+      "updated_at": "2026-12-18T01:09:44Z",
       "archived": false,
       "fork": false
     },
@@ -120,9 +120,9 @@
       "html_url": "https://github.com/celery/kombu",
       "description": "Messaging library for Python.",
       "language": "Python",
-      "stargazers_count": 3158,
-      "forks_count": 1144,
-      "open_issues_count": 280,
+      "stargazers_count": 3159,
+      "forks_count": 1145,
+      "open_issues_count": 281,
       "topics": [
         "celery",
         "kombu",
@@ -138,7 +138,7 @@
       ],
       "homepage": "http://kombu.readthedocs.org/",
       "created_at": "2010-06-23T10:10:24Z",
-      "updated_at": "2026-12-13T05:55:13Z",
+      "updated_at": "2026-12-18T06:12:04Z",
       "archived": false,
       "fork": false
     }
