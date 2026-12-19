@@ -1,17 +1,32 @@
 [
   {
+    "day": "2026-12-18",
+    "version": "0.2.2",
+    "downloads": 5
+  },
+  {
+    "day": "2026-12-18",
+    "version": "0.1.0",
+    "downloads": 3
+  },
+  {
+    "day": "2026-12-18",
+    "version": "0.2.1",
+    "downloads": 3
+  },
+  {
     "day": "2026-12-17",
     "version": "0.2.2",
     "downloads": 6
   },
   {
     "day": "2026-12-17",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
     "day": "2026-12-17",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -36,12 +51,12 @@
   },
   {
     "day": "2026-12-15",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-12-15",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -51,17 +66,17 @@
   },
   {
     "day": "2026-12-12",
+    "version": "0.1.0",
+    "downloads": 4
+  },
+  {
+    "day": "2026-12-12",
     "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2026-12-12",
     "version": "0.2.1",
-    "downloads": 4
-  },
-  {
-    "day": "2026-12-12",
-    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -81,12 +96,12 @@
   },
   {
     "day": "2026-12-10",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-12-10",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -156,22 +171,22 @@
   },
   {
     "day": "2026-12-04",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-12-04",
     "version": "0.1.0",
     "downloads": 2
   },
   {
-    "day": "2026-12-03",
-    "version": "0.2.2",
-    "downloads": 1
+    "day": "2026-12-04",
+    "version": "0.2.1",
+    "downloads": 2
   },
   {
     "day": "2026-12-03",
     "version": "0.2.1",
+    "downloads": 1
+  },
+  {
+    "day": "2026-12-03",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -201,12 +216,12 @@
   },
   {
     "day": "2026-11-29",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 10
   },
   {
     "day": "2026-11-29",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 10
   },
   {
@@ -236,12 +251,12 @@
   },
   {
     "day": "2026-11-26",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
     "day": "2026-11-26",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -261,12 +276,12 @@
   },
   {
     "day": "2026-11-23",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-11-23",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -276,12 +291,12 @@
   },
   {
     "day": "2026-11-22",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2026-11-22",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -291,17 +306,17 @@
   },
   {
     "day": "2026-11-17",
-    "version": "0.2.1",
-    "downloads": 1
-  },
-  {
-    "day": "2026-11-17",
     "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-11-17",
     "version": "0.2.2",
+    "downloads": 1
+  },
+  {
+    "day": "2026-11-17",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -316,12 +331,12 @@
   },
   {
     "day": "2026-11-15",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-11-15",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -356,12 +371,12 @@
   },
   {
     "day": "2026-11-02",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-11-02",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -376,12 +391,12 @@
   },
   {
     "day": "2026-10-30",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2026-10-30",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -396,12 +411,12 @@
   },
   {
     "day": "2026-10-28",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-10-28",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -476,13 +491,18 @@
   },
   {
     "day": "2026-10-19",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2026-10-19",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
+  },
+  {
+    "day": "2026-10-18",
+    "version": "0.1.0",
+    "downloads": 2
   },
   {
     "day": "2026-10-18",
@@ -492,11 +512,6 @@
   {
     "day": "2026-10-18",
     "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2026-10-18",
-    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -546,22 +561,22 @@
   },
   {
     "day": "2026-10-10",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-10-10",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2026-10-09",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-10-09",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-10-09",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -601,17 +616,17 @@
   },
   {
     "day": "2026-10-02",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-10-02",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-10-02",
     "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2026-10-02",
-    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -681,17 +696,17 @@
   },
   {
     "day": "2026-09-16",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2026-09-16",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-09-16",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-09-16",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -741,12 +756,12 @@
   },
   {
     "day": "2026-09-09",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-09-09",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -771,12 +786,12 @@
   },
   {
     "day": "2026-08-31",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-08-31",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -821,12 +836,12 @@
   },
   {
     "day": "2026-08-25",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2026-08-25",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 3
   },
   {
@@ -866,12 +881,12 @@
   },
   {
     "day": "2026-08-19",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-08-19",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -896,7 +911,7 @@
   },
   {
     "day": "2026-08-14",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -906,7 +921,7 @@
   },
   {
     "day": "2026-08-14",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -936,27 +951,27 @@
   },
   {
     "day": "2026-08-09",
-    "version": "0.2.1",
-    "downloads": 1
-  },
-  {
-    "day": "2026-08-09",
-    "version": "0.2.2",
-    "downloads": 1
-  },
-  {
-    "day": "2026-08-09",
     "version": "0.1.0",
     "downloads": 1
   },
   {
-    "day": "2026-08-08",
+    "day": "2026-08-09",
     "version": "0.2.2",
-    "downloads": 2
+    "downloads": 1
+  },
+  {
+    "day": "2026-08-09",
+    "version": "0.2.1",
+    "downloads": 1
   },
   {
     "day": "2026-08-08",
     "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2026-08-08",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -971,12 +986,12 @@
   },
   {
     "day": "2026-08-06",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-08-06",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -1001,12 +1016,12 @@
   },
   {
     "day": "2026-08-04",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
     "day": "2026-08-04",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -1086,13 +1101,18 @@
   },
   {
     "day": "2026-07-19",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2026-07-19",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 3
+  },
+  {
+    "day": "2026-07-18",
+    "version": "0.2.2",
+    "downloads": 2
   },
   {
     "day": "2026-07-18",
@@ -1102,11 +1122,6 @@
   {
     "day": "2026-07-18",
     "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-07-18",
-    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -1116,12 +1131,12 @@
   },
   {
     "day": "2026-07-17",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-07-17",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1131,12 +1146,12 @@
   },
   {
     "day": "2026-07-16",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-07-16",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -1151,17 +1166,17 @@
   },
   {
     "day": "2026-07-10",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2026-07-10",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-07-10",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-07-10",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1171,22 +1186,22 @@
   },
   {
     "day": "2026-07-09",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2026-07-09",
     "version": "0.2.1",
     "downloads": 2
   },
   {
-    "day": "2026-07-07",
+    "day": "2026-07-09",
     "version": "0.1.0",
-    "downloads": 4
+    "downloads": 2
   },
   {
     "day": "2026-07-07",
     "version": "0.2.2",
+    "downloads": 4
+  },
+  {
+    "day": "2026-07-07",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -1201,12 +1216,12 @@
   },
   {
     "day": "2026-07-05",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2026-07-05",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -1311,12 +1326,12 @@
   },
   {
     "day": "2026-06-21",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-06-21",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1386,12 +1401,12 @@
   },
   {
     "day": "2026-06-13",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-06-13",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -1401,12 +1416,12 @@
   },
   {
     "day": "2026-06-11",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-06-11",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -1436,12 +1451,12 @@
   },
   {
     "day": "2026-06-08",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-06-08",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1501,22 +1516,22 @@
   },
   {
     "day": "2026-06-03",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-06-03",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-06-02",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-06-02",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1546,27 +1561,27 @@
   },
   {
     "day": "2026-05-29",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-05-29",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-05-28",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-05-28",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-05-28",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-05-28",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-05-28",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -1576,16 +1591,16 @@
   },
   {
     "day": "2026-05-26",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-05-26",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-05-26",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2026-05-26",
     "version": "0.1.0",
     "downloads": 2
   },
@@ -1596,13 +1611,18 @@
   },
   {
     "day": "2026-05-23",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-05-23",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
+  },
+  {
+    "day": "2026-05-21",
+    "version": "0.2.1",
+    "downloads": 4
   },
   {
     "day": "2026-05-21",
@@ -1615,9 +1635,9 @@
     "downloads": 4
   },
   {
-    "day": "2026-05-21",
+    "day": "2026-05-20",
     "version": "0.2.1",
-    "downloads": 4
+    "downloads": 3
   },
   {
     "day": "2026-05-20",
@@ -1630,23 +1650,18 @@
     "downloads": 3
   },
   {
-    "day": "2026-05-20",
-    "version": "0.2.1",
-    "downloads": 3
-  },
-  {
     "day": "2026-05-19",
     "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-05-19",
-    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-05-19",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-05-19",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -1666,12 +1681,12 @@
   },
   {
     "day": "2026-05-15",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2026-05-15",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -1726,12 +1741,12 @@
   },
   {
     "day": "2026-05-07",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-05-07",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -1746,12 +1761,12 @@
   },
   {
     "day": "2026-05-06",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-05-06",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -1786,11 +1801,6 @@
   },
   {
     "day": "2026-04-30",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-04-30",
     "version": "0.2.2",
     "downloads": 2
   },
@@ -1800,6 +1810,16 @@
     "downloads": 2
   },
   {
+    "day": "2026-04-30",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2026-04-29",
+    "version": "0.1.0",
+    "downloads": 3
+  },
+  {
     "day": "2026-04-29",
     "version": "0.2.2",
     "downloads": 3
@@ -1807,11 +1827,6 @@
   {
     "day": "2026-04-29",
     "version": "0.2.1",
-    "downloads": 3
-  },
-  {
-    "day": "2026-04-29",
-    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -1916,12 +1931,12 @@
   },
   {
     "day": "2026-04-17",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2026-04-17",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -1931,12 +1946,12 @@
   },
   {
     "day": "2026-04-15",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2026-04-15",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -1966,17 +1981,17 @@
   },
   {
     "day": "2026-04-08",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-04-08",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-04-08",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-04-08",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -1996,17 +2011,17 @@
   },
   {
     "day": "2026-04-06",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-04-06",
     "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-04-06",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-04-06",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2016,7 +2031,7 @@
   },
   {
     "day": "2026-03-31",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -2026,7 +2041,12 @@
   },
   {
     "day": "2026-03-31",
-    "version": "0.1.0",
+    "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-03-29",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2037,11 +2057,6 @@
   {
     "day": "2026-03-29",
     "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2026-03-29",
-    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2056,22 +2071,22 @@
   },
   {
     "day": "2026-03-27",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-03-27",
-    "version": "0.1.0",
+    "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2026-03-26",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-03-26",
     "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2026-03-26",
-    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -2126,18 +2141,13 @@
   },
   {
     "day": "2026-03-16",
-    "version": "0.1.0",
-    "downloads": 4
-  },
-  {
-    "day": "2026-03-16",
     "version": "0.2.1",
     "downloads": 4
   },
   {
-    "day": "2026-03-15",
+    "day": "2026-03-16",
     "version": "0.1.0",
-    "downloads": 1
+    "downloads": 4
   },
   {
     "day": "2026-03-15",
@@ -2147,6 +2157,11 @@
   {
     "day": "2026-03-15",
     "version": "0.2.2",
+    "downloads": 1
+  },
+  {
+    "day": "2026-03-15",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -2246,12 +2261,12 @@
   },
   {
     "day": "2026-02-26",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-02-26",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -2261,6 +2276,11 @@
   },
   {
     "day": "2026-02-22",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2026-02-22",
     "version": "0.2.2",
     "downloads": 2
   },
@@ -2270,18 +2290,13 @@
     "downloads": 2
   },
   {
-    "day": "2026-02-22",
+    "day": "2026-02-18",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-02-18",
     "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2026-02-18",
-    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2356,12 +2371,12 @@
   },
   {
     "day": "2026-02-07",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-02-07",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -2376,12 +2391,12 @@
   },
   {
     "day": "2026-02-06",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-02-06",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2396,12 +2411,12 @@
   },
   {
     "day": "2026-02-01",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
     "day": "2026-02-01",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -2436,12 +2451,12 @@
   },
   {
     "day": "2026-01-26",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2026-01-26",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -2451,12 +2466,12 @@
   },
   {
     "day": "2026-01-25",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2026-01-25",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -2491,12 +2506,12 @@
   },
   {
     "day": "2026-01-18",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2026-01-18",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -2506,12 +2521,12 @@
   },
   {
     "day": "2026-01-16",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-01-16",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -2546,11 +2561,16 @@
   },
   {
     "day": "2026-01-10",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2026-01-10",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2026-01-08",
     "version": "0.2.1",
     "downloads": 2
   },
@@ -2562,11 +2582,6 @@
   {
     "day": "2026-01-08",
     "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2026-01-08",
-    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2611,7 +2626,7 @@
   },
   {
     "day": "2025-12-31",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -2621,7 +2636,7 @@
   },
   {
     "day": "2025-12-31",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -2631,12 +2646,12 @@
   },
   {
     "day": "2025-12-28",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 3
   },
   {
     "day": "2025-12-28",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -2651,12 +2666,12 @@
   },
   {
     "day": "2025-12-25",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-12-25",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -2666,7 +2681,7 @@
   },
   {
     "day": "2025-12-23",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2676,8 +2691,13 @@
   },
   {
     "day": "2025-12-23",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
+  },
+  {
+    "day": "2025-12-22",
+    "version": "0.2.1",
+    "downloads": 4
   },
   {
     "day": "2025-12-22",
@@ -2690,16 +2710,6 @@
     "downloads": 4
   },
   {
-    "day": "2025-12-22",
-    "version": "0.2.1",
-    "downloads": 4
-  },
-  {
-    "day": "2025-12-20",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
     "day": "2025-12-20",
     "version": "0.1.0",
     "downloads": 2
@@ -2707,6 +2717,11 @@
   {
     "day": "2025-12-20",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2025-12-20",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2731,6 +2746,11 @@
   },
   {
     "day": "2025-12-17",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2025-12-17",
     "version": "0.2.2",
     "downloads": 2
   },
@@ -2740,9 +2760,9 @@
     "downloads": 2
   },
   {
-    "day": "2025-12-17",
-    "version": "0.1.0",
-    "downloads": 2
+    "day": "2025-12-16",
+    "version": "0.2.1",
+    "downloads": 3
   },
   {
     "day": "2025-12-16",
@@ -2751,17 +2771,7 @@
   },
   {
     "day": "2025-12-16",
-    "version": "0.2.1",
-    "downloads": 3
-  },
-  {
-    "day": "2025-12-16",
     "version": "0.1.0",
-    "downloads": 1
-  },
-  {
-    "day": "2025-12-13",
-    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -2772,6 +2782,11 @@
   {
     "day": "2025-12-13",
     "version": "0.1.0",
+    "downloads": 1
+  },
+  {
+    "day": "2025-12-13",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -2781,12 +2796,12 @@
   },
   {
     "day": "2025-12-12",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-12-12",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -2801,12 +2816,12 @@
   },
   {
     "day": "2025-12-09",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-12-09",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2821,11 +2836,6 @@
   },
   {
     "day": "2025-12-07",
-    "version": "0.2.2",
-    "downloads": 4
-  },
-  {
-    "day": "2025-12-07",
     "version": "0.2.1",
     "downloads": 4
   },
@@ -2835,23 +2845,28 @@
     "downloads": 4
   },
   {
+    "day": "2025-12-07",
+    "version": "0.2.2",
+    "downloads": 4
+  },
+  {
     "day": "2025-12-06",
     "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-12-06",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-12-06",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-12-05",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 5
   },
   {
@@ -2861,7 +2876,7 @@
   },
   {
     "day": "2025-12-05",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 5
   },
   {
@@ -2871,22 +2886,22 @@
   },
   {
     "day": "2025-12-03",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-12-03",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-12-02",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-12-02",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2025-12-02",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2906,12 +2921,12 @@
   },
   {
     "day": "2025-11-29",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-11-29",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -2926,12 +2941,12 @@
   },
   {
     "day": "2025-11-26",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-11-26",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -2941,12 +2956,12 @@
   },
   {
     "day": "2025-11-25",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
     "day": "2025-11-25",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -2961,12 +2976,12 @@
   },
   {
     "day": "2025-11-22",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2025-11-22",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -2991,22 +3006,17 @@
   },
   {
     "day": "2025-11-18",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-11-18",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-11-17",
     "version": "0.1.0",
-    "downloads": 1
-  },
-  {
-    "day": "2025-11-17",
-    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -3015,8 +3025,13 @@
     "downloads": 1
   },
   {
+    "day": "2025-11-17",
+    "version": "0.2.1",
+    "downloads": 1
+  },
+  {
     "day": "2025-11-16",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3026,7 +3041,7 @@
   },
   {
     "day": "2025-11-16",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3106,7 +3121,7 @@
   },
   {
     "day": "2025-11-07",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3116,7 +3131,7 @@
   },
   {
     "day": "2025-11-07",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -3126,12 +3141,12 @@
   },
   {
     "day": "2025-11-04",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 6
   },
   {
     "day": "2025-11-04",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
@@ -3146,12 +3161,12 @@
   },
   {
     "day": "2025-10-31",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-10-31",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3161,7 +3176,7 @@
   },
   {
     "day": "2025-10-24",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3171,7 +3186,7 @@
   },
   {
     "day": "2025-10-24",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3186,12 +3201,12 @@
   },
   {
     "day": "2025-10-21",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-10-21",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -3216,7 +3231,7 @@
   },
   {
     "day": "2025-10-15",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -3226,7 +3241,7 @@
   },
   {
     "day": "2025-10-15",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 3
   },
   {
@@ -3251,11 +3266,6 @@
   },
   {
     "day": "2025-10-02",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-10-02",
     "version": "0.1.0",
     "downloads": 2
   },
@@ -3265,9 +3275,19 @@
     "downloads": 2
   },
   {
+    "day": "2025-10-02",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
     "day": "2025-10-01",
     "version": "0.2.2",
     "downloads": 2
+  },
+  {
+    "day": "2025-10-01",
+    "version": "0.2.1",
+    "downloads": 1
   },
   {
     "day": "2025-10-01",
@@ -3275,18 +3295,8 @@
     "downloads": 1
   },
   {
-    "day": "2025-10-01",
-    "version": "0.2.1",
-    "downloads": 1
-  },
-  {
     "day": "2025-09-29",
     "version": "0.2.1",
-    "downloads": 3
-  },
-  {
-    "day": "2025-09-29",
-    "version": "0.2.2",
     "downloads": 3
   },
   {
@@ -3295,9 +3305,9 @@
     "downloads": 3
   },
   {
-    "day": "2025-09-27",
-    "version": "0.2.1",
-    "downloads": 4
+    "day": "2025-09-29",
+    "version": "0.2.2",
+    "downloads": 3
   },
   {
     "day": "2025-09-27",
@@ -3307,16 +3317,21 @@
   {
     "day": "2025-09-27",
     "version": "0.1.0",
+    "downloads": 4
+  },
+  {
+    "day": "2025-09-27",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-09-26",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-09-26",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3326,12 +3341,12 @@
   },
   {
     "day": "2025-09-24",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-09-24",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3421,17 +3436,17 @@
   },
   {
     "day": "2025-09-10",
+    "version": "0.2.2",
+    "downloads": 4
+  },
+  {
+    "day": "2025-09-10",
     "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-09-10",
     "version": "0.1.0",
-    "downloads": 4
-  },
-  {
-    "day": "2025-09-10",
-    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -3446,16 +3461,16 @@
   },
   {
     "day": "2025-09-08",
-    "version": "0.1.0",
-    "downloads": 1
-  },
-  {
-    "day": "2025-09-08",
     "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2025-09-08",
+    "version": "0.1.0",
+    "downloads": 1
+  },
+  {
+    "day": "2025-09-08",
     "version": "0.2.1",
     "downloads": 1
   },
@@ -3466,17 +3481,17 @@
   },
   {
     "day": "2025-09-05",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-09-05",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-09-04",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -3486,7 +3501,7 @@
   },
   {
     "day": "2025-09-04",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -3511,12 +3526,12 @@
   },
   {
     "day": "2025-09-01",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-09-01",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3541,17 +3556,17 @@
   },
   {
     "day": "2025-08-24",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2025-08-24",
     "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-08-24",
     "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2025-08-24",
-    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -3576,12 +3591,12 @@
   },
   {
     "day": "2025-08-20",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-08-20",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3601,7 +3616,7 @@
   },
   {
     "day": "2025-08-16",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3611,12 +3626,12 @@
   },
   {
     "day": "2025-08-16",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-08-13",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
@@ -3626,7 +3641,7 @@
   },
   {
     "day": "2025-08-13",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
@@ -3666,27 +3681,27 @@
   },
   {
     "day": "2025-08-08",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-08-08",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-08-08",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
-    "day": "2025-08-07",
+    "day": "2025-08-08",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-08-07",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2025-08-07",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -3741,22 +3756,22 @@
   },
   {
     "day": "2025-07-30",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-07-30",
     "version": "0.2.1",
     "downloads": 2
   },
   {
-    "day": "2025-07-28",
+    "day": "2025-07-30",
     "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-07-28",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2025-07-28",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -3801,12 +3816,12 @@
   },
   {
     "day": "2025-07-25",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-07-25",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -3821,12 +3836,12 @@
   },
   {
     "day": "2025-07-18",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-07-18",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3846,27 +3861,27 @@
   },
   {
     "day": "2025-07-15",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2025-07-15",
     "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-07-15",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
-    "day": "2025-07-15",
+    "day": "2025-07-14",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-07-14",
     "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-07-14",
-    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -3881,12 +3896,12 @@
   },
   {
     "day": "2025-07-13",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-07-13",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -3936,27 +3951,27 @@
   },
   {
     "day": "2025-07-03",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-07-03",
-    "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2025-07-03",
     "version": "0.2.1",
     "downloads": 2
   },
   {
-    "day": "2025-07-01",
+    "day": "2025-07-03",
     "version": "0.1.0",
-    "downloads": 4
+    "downloads": 2
+  },
+  {
+    "day": "2025-07-03",
+    "version": "0.2.2",
+    "downloads": 2
   },
   {
     "day": "2025-07-01",
     "version": "0.2.2",
+    "downloads": 4
+  },
+  {
+    "day": "2025-07-01",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -3981,7 +3996,7 @@
   },
   {
     "day": "2025-06-21",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -3991,8 +4006,13 @@
   },
   {
     "day": "2025-06-21",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
+  },
+  {
+    "day": "2025-06-20",
+    "version": "0.1.0",
+    "downloads": 1
   },
   {
     "day": "2025-06-20",
@@ -4002,11 +4022,6 @@
   {
     "day": "2025-06-20",
     "version": "0.2.2",
-    "downloads": 1
-  },
-  {
-    "day": "2025-06-20",
-    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -4016,7 +4031,7 @@
   },
   {
     "day": "2025-06-13",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4026,16 +4041,11 @@
   },
   {
     "day": "2025-06-13",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-06-11",
-    "version": "0.2.2",
-    "downloads": 3
-  },
-  {
-    "day": "2025-06-11",
     "version": "0.1.0",
     "downloads": 3
   },
@@ -4045,8 +4055,13 @@
     "downloads": 3
   },
   {
+    "day": "2025-06-11",
+    "version": "0.2.2",
+    "downloads": 3
+  },
+  {
     "day": "2025-06-10",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -4056,7 +4071,7 @@
   },
   {
     "day": "2025-06-10",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -4081,12 +4096,12 @@
   },
   {
     "day": "2025-06-06",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-06-06",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -4101,11 +4116,6 @@
   },
   {
     "day": "2025-05-30",
-    "version": "0.2.1",
-    "downloads": 1
-  },
-  {
-    "day": "2025-05-30",
     "version": "0.2.2",
     "downloads": 1
   },
@@ -4115,8 +4125,13 @@
     "downloads": 1
   },
   {
+    "day": "2025-05-30",
+    "version": "0.2.1",
+    "downloads": 1
+  },
+  {
     "day": "2025-05-27",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -4126,7 +4141,7 @@
   },
   {
     "day": "2025-05-27",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -4181,12 +4196,12 @@
   },
   {
     "day": "2025-05-17",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-05-17",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -4196,16 +4211,11 @@
   },
   {
     "day": "2025-05-14",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-05-14",
     "version": "0.1.0",
     "downloads": 2
   },
   {
-    "day": "2025-05-13",
+    "day": "2025-05-14",
     "version": "0.2.1",
     "downloads": 2
   },
@@ -4217,6 +4227,11 @@
   {
     "day": "2025-05-13",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2025-05-13",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4231,12 +4246,12 @@
   },
   {
     "day": "2025-05-08",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-05-08",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4246,11 +4261,6 @@
   },
   {
     "day": "2025-05-06",
-    "version": "0.2.1",
-    "downloads": 10
-  },
-  {
-    "day": "2025-05-06",
     "version": "0.1.0",
     "downloads": 10
   },
@@ -4260,13 +4270,18 @@
     "downloads": 10
   },
   {
-    "day": "2025-05-04",
-    "version": "0.1.0",
-    "downloads": 2
+    "day": "2025-05-06",
+    "version": "0.2.1",
+    "downloads": 10
   },
   {
     "day": "2025-05-04",
     "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2025-05-04",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4281,12 +4296,12 @@
   },
   {
     "day": "2025-05-03",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-05-03",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -4296,12 +4311,12 @@
   },
   {
     "day": "2025-05-02",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2025-05-02",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -4326,12 +4341,12 @@
   },
   {
     "day": "2025-04-30",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-04-30",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4356,12 +4371,12 @@
   },
   {
     "day": "2025-04-27",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-04-27",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -4371,7 +4386,7 @@
   },
   {
     "day": "2025-04-26",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -4381,7 +4396,7 @@
   },
   {
     "day": "2025-04-26",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -4411,7 +4426,7 @@
   },
   {
     "day": "2025-04-23",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4421,32 +4436,32 @@
   },
   {
     "day": "2025-04-23",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-04-22",
+    "version": "0.1.0",
+    "downloads": 4
+  },
+  {
+    "day": "2025-04-22",
+    "version": "0.2.2",
+    "downloads": 4
+  },
+  {
+    "day": "2025-04-22",
     "version": "0.2.1",
     "downloads": 4
   },
   {
-    "day": "2025-04-22",
-    "version": "0.1.0",
-    "downloads": 4
-  },
-  {
-    "day": "2025-04-22",
+    "day": "2025-04-21",
     "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2025-04-21",
     "version": "0.1.0",
-    "downloads": 4
-  },
-  {
-    "day": "2025-04-21",
-    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -4471,17 +4486,17 @@
   },
   {
     "day": "2025-04-19",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-04-19",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-04-19",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2025-04-19",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4491,12 +4506,12 @@
   },
   {
     "day": "2025-04-18",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-04-18",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -4516,12 +4531,12 @@
   },
   {
     "day": "2025-04-16",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-04-16",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4546,17 +4561,17 @@
   },
   {
     "day": "2025-04-14",
+    "version": "0.2.1",
+    "downloads": 4
+  },
+  {
+    "day": "2025-04-14",
     "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-04-14",
     "version": "0.2.2",
-    "downloads": 4
-  },
-  {
-    "day": "2025-04-14",
-    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -4576,7 +4591,7 @@
   },
   {
     "day": "2025-04-12",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
@@ -4586,7 +4601,7 @@
   },
   {
     "day": "2025-04-12",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
@@ -4611,12 +4626,12 @@
   },
   {
     "day": "2025-04-09",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-04-09",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4636,12 +4651,12 @@
   },
   {
     "day": "2025-04-07",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-04-07",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -4666,12 +4681,12 @@
   },
   {
     "day": "2025-04-05",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-04-05",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -4711,12 +4726,12 @@
   },
   {
     "day": "2025-04-02",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-04-02",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -4736,7 +4751,7 @@
   },
   {
     "day": "2025-03-31",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -4746,7 +4761,7 @@
   },
   {
     "day": "2025-03-31",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4756,12 +4771,12 @@
   },
   {
     "day": "2025-03-30",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-03-30",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -4811,17 +4826,17 @@
   },
   {
     "day": "2025-03-26",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-03-26",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-03-25",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4831,12 +4846,7 @@
   },
   {
     "day": "2025-03-25",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-03-24",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -4850,18 +4860,23 @@
     "downloads": 2
   },
   {
+    "day": "2025-03-24",
+    "version": "0.1.0",
+    "downloads": 2
+  },
+  {
     "day": "2025-03-23",
     "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-03-23",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
     "day": "2025-03-23",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -4896,12 +4911,12 @@
   },
   {
     "day": "2025-03-19",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-03-19",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4931,12 +4946,12 @@
   },
   {
     "day": "2025-03-16",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
     "day": "2025-03-16",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
@@ -4946,27 +4961,27 @@
   },
   {
     "day": "2025-03-15",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-03-15",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-03-14",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
-    "day": "2025-03-14",
     "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-03-14",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2025-03-14",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2025-03-14",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -4986,12 +5001,12 @@
   },
   {
     "day": "2025-03-12",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-03-12",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -5021,12 +5036,12 @@
   },
   {
     "day": "2025-03-09",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-03-09",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -5036,12 +5051,12 @@
   },
   {
     "day": "2025-03-08",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2025-03-08",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -5061,12 +5076,12 @@
   },
   {
     "day": "2025-03-06",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-03-06",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5086,7 +5101,7 @@
   },
   {
     "day": "2025-03-04",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -5096,7 +5111,7 @@
   },
   {
     "day": "2025-03-04",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -5121,12 +5136,12 @@
   },
   {
     "day": "2025-03-02",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-03-02",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -5136,12 +5151,12 @@
   },
   {
     "day": "2025-03-01",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-03-01",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5166,12 +5181,12 @@
   },
   {
     "day": "2025-02-26",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-02-26",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -5186,22 +5201,22 @@
   },
   {
     "day": "2025-02-24",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2025-02-24",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-02-23",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-02-23",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -5236,27 +5251,27 @@
   },
   {
     "day": "2025-02-20",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2025-02-20",
+    "version": "0.2.1",
+    "downloads": 4
+  },
+  {
+    "day": "2025-02-19",
     "version": "0.2.2",
+    "downloads": 4
+  },
+  {
+    "day": "2025-02-19",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2025-02-19",
     "version": "0.1.0",
-    "downloads": 4
-  },
-  {
-    "day": "2025-02-19",
-    "version": "0.2.2",
-    "downloads": 4
-  },
-  {
-    "day": "2025-02-19",
-    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -5301,12 +5316,12 @@
   },
   {
     "day": "2025-02-15",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2025-02-15",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -5351,6 +5366,11 @@
   },
   {
     "day": "2025-02-11",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2025-02-11",
     "version": "0.2.2",
     "downloads": 2
   },
@@ -5360,18 +5380,13 @@
     "downloads": 2
   },
   {
-    "day": "2025-02-11",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
     "day": "2025-02-10",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 8
   },
   {
     "day": "2025-02-10",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 8
   },
   {
@@ -5401,12 +5416,12 @@
   },
   {
     "day": "2025-02-08",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2025-02-08",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -5436,12 +5451,12 @@
   },
   {
     "day": "2025-02-05",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2025-02-05",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -5451,12 +5466,12 @@
   },
   {
     "day": "2025-02-03",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2025-02-03",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5471,18 +5486,13 @@
   },
   {
     "day": "2025-02-02",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-02-02",
     "version": "0.2.1",
     "downloads": 2
   },
   {
-    "day": "2025-01-31",
+    "day": "2025-02-02",
     "version": "0.1.0",
-    "downloads": 5
+    "downloads": 2
   },
   {
     "day": "2025-01-31",
@@ -5492,6 +5502,11 @@
   {
     "day": "2025-01-31",
     "version": "0.2.2",
+    "downloads": 5
+  },
+  {
+    "day": "2025-01-31",
+    "version": "0.1.0",
     "downloads": 5
   },
   {
@@ -5501,12 +5516,12 @@
   },
   {
     "day": "2025-01-30",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
     "day": "2025-01-30",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
@@ -5581,7 +5596,7 @@
   },
   {
     "day": "2025-01-21",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -5591,7 +5606,7 @@
   },
   {
     "day": "2025-01-21",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -5601,18 +5616,13 @@
   },
   {
     "day": "2025-01-20",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-01-20",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
-  },
-  {
-    "day": "2025-01-19",
-    "version": "0.2.1",
-    "downloads": 4
   },
   {
     "day": "2025-01-19",
@@ -5622,6 +5632,11 @@
   {
     "day": "2025-01-19",
     "version": "0.1.0",
+    "downloads": 4
+  },
+  {
+    "day": "2025-01-19",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -5646,17 +5661,17 @@
   },
   {
     "day": "2025-01-15",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
     "day": "2025-01-15",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
     "day": "2025-01-14",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 1
   },
   {
@@ -5666,8 +5681,13 @@
   },
   {
     "day": "2025-01-14",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 1
+  },
+  {
+    "day": "2025-01-13",
+    "version": "0.2.1",
+    "downloads": 2
   },
   {
     "day": "2025-01-13",
@@ -5677,11 +5697,6 @@
   {
     "day": "2025-01-13",
     "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2025-01-13",
-    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5701,7 +5716,7 @@
   },
   {
     "day": "2025-01-11",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -5711,7 +5726,7 @@
   },
   {
     "day": "2025-01-11",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -5761,12 +5776,12 @@
   },
   {
     "day": "2025-01-07",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2025-01-07",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -5811,12 +5826,12 @@
   },
   {
     "day": "2025-01-04",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2025-01-04",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -5876,12 +5891,12 @@
   },
   {
     "day": "2024-12-29",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-12-29",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -5906,12 +5921,12 @@
   },
   {
     "day": "2024-12-27",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2024-12-27",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5961,12 +5976,12 @@
   },
   {
     "day": "2024-12-22",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2024-12-22",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
@@ -5991,12 +6006,12 @@
   },
   {
     "day": "2024-12-20",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-12-20",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6031,12 +6046,12 @@
   },
   {
     "day": "2024-12-16",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2024-12-16",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6131,12 +6146,12 @@
   },
   {
     "day": "2024-12-06",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-12-06",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6201,12 +6216,12 @@
   },
   {
     "day": "2024-11-27",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-11-27",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6231,12 +6246,12 @@
   },
   {
     "day": "2024-11-24",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2024-11-24",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6256,12 +6271,12 @@
   },
   {
     "day": "2024-11-22",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
     "day": "2024-11-22",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 3
   },
   {
@@ -6286,12 +6301,12 @@
   },
   {
     "day": "2024-11-19",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2024-11-19",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -6301,12 +6316,12 @@
   },
   {
     "day": "2024-11-18",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-11-18",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6331,12 +6346,12 @@
   },
   {
     "day": "2024-11-15",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-11-15",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6351,12 +6366,12 @@
   },
   {
     "day": "2024-11-14",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
     "day": "2024-11-14",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
@@ -6381,12 +6396,12 @@
   },
   {
     "day": "2024-11-12",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-11-12",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6426,17 +6441,17 @@
   },
   {
     "day": "2024-11-09",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2024-11-09",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-11-07",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 3
   },
   {
@@ -6446,7 +6461,7 @@
   },
   {
     "day": "2024-11-07",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
@@ -6476,7 +6491,7 @@
   },
   {
     "day": "2024-11-04",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -6486,7 +6501,7 @@
   },
   {
     "day": "2024-11-04",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6496,12 +6511,12 @@
   },
   {
     "day": "2024-11-02",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-11-02",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6511,12 +6526,12 @@
   },
   {
     "day": "2024-11-01",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2024-11-01",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6536,27 +6551,27 @@
   },
   {
     "day": "2024-10-30",
-    "version": "0.1.0",
-    "downloads": 2
-  },
-  {
-    "day": "2024-10-30",
-    "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2024-10-30",
     "version": "0.2.1",
     "downloads": 2
   },
   {
-    "day": "2024-10-28",
+    "day": "2024-10-30",
     "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2024-10-30",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2024-10-28",
     "version": "0.1.0",
+    "downloads": 2
+  },
+  {
+    "day": "2024-10-28",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -6576,12 +6591,12 @@
   },
   {
     "day": "2024-10-26",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-10-26",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6601,7 +6616,7 @@
   },
   {
     "day": "2024-10-24",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -6611,13 +6626,8 @@
   },
   {
     "day": "2024-10-24",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
-  },
-  {
-    "day": "2024-10-23",
-    "version": "0.1.0",
-    "downloads": 2
   },
   {
     "day": "2024-10-23",
@@ -6627,6 +6637,11 @@
   {
     "day": "2024-10-23",
     "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2024-10-23",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6646,7 +6661,7 @@
   },
   {
     "day": "2024-10-21",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 8
   },
   {
@@ -6656,7 +6671,7 @@
   },
   {
     "day": "2024-10-21",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 8
   },
   {
@@ -6681,12 +6696,12 @@
   },
   {
     "day": "2024-10-18",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
     "day": "2024-10-18",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
@@ -6711,7 +6726,7 @@
   },
   {
     "day": "2024-10-16",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -6721,7 +6736,7 @@
   },
   {
     "day": "2024-10-16",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -6741,12 +6756,12 @@
   },
   {
     "day": "2024-10-14",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2024-10-14",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -6756,17 +6771,17 @@
   },
   {
     "day": "2024-10-13",
+    "version": "0.2.1",
+    "downloads": 1
+  },
+  {
+    "day": "2024-10-13",
     "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2024-10-13",
     "version": "0.1.0",
-    "downloads": 1
-  },
-  {
-    "day": "2024-10-13",
-    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -6776,12 +6791,12 @@
   },
   {
     "day": "2024-10-12",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2024-10-12",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -6801,11 +6816,6 @@
   },
   {
     "day": "2024-10-10",
-    "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2024-10-10",
     "version": "0.2.1",
     "downloads": 2
   },
@@ -6815,18 +6825,23 @@
     "downloads": 2
   },
   {
+    "day": "2024-10-10",
+    "version": "0.2.2",
+    "downloads": 2
+  },
+  {
     "day": "2024-10-09",
     "version": "0.2.2",
     "downloads": 6
   },
   {
     "day": "2024-10-09",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 6
   },
   {
     "day": "2024-10-09",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 6
   },
   {
@@ -6851,22 +6866,22 @@
   },
   {
     "day": "2024-10-07",
-    "version": "0.2.1",
-    "downloads": 6
-  },
-  {
-    "day": "2024-10-07",
     "version": "0.1.0",
     "downloads": 6
   },
   {
-    "day": "2024-10-06",
-    "version": "0.2.2",
-    "downloads": 5
+    "day": "2024-10-07",
+    "version": "0.2.1",
+    "downloads": 6
   },
   {
     "day": "2024-10-06",
     "version": "0.2.1",
+    "downloads": 5
+  },
+  {
+    "day": "2024-10-06",
+    "version": "0.2.2",
     "downloads": 5
   },
   {
@@ -6891,27 +6906,27 @@
   },
   {
     "day": "2024-10-04",
-    "version": "0.2.1",
-    "downloads": 7
-  },
-  {
-    "day": "2024-10-04",
-    "version": "0.2.2",
-    "downloads": 7
-  },
-  {
-    "day": "2024-10-04",
     "version": "0.1.0",
     "downloads": 7
   },
   {
-    "day": "2024-10-03",
+    "day": "2024-10-04",
+    "version": "0.2.1",
+    "downloads": 7
+  },
+  {
+    "day": "2024-10-04",
     "version": "0.2.2",
-    "downloads": 1
+    "downloads": 7
   },
   {
     "day": "2024-10-03",
     "version": "0.2.1",
+    "downloads": 1
+  },
+  {
+    "day": "2024-10-03",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
@@ -6956,7 +6971,7 @@
   },
   {
     "day": "2024-09-28",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
@@ -6966,7 +6981,7 @@
   },
   {
     "day": "2024-09-28",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -7006,12 +7021,12 @@
   },
   {
     "day": "2024-09-23",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 7
   },
   {
     "day": "2024-09-23",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 7
   },
   {
@@ -7021,27 +7036,27 @@
   },
   {
     "day": "2024-09-21",
+    "version": "0.2.1",
+    "downloads": 2
+  },
+  {
+    "day": "2024-09-21",
+    "version": "0.2.2",
+    "downloads": 2
+  },
+  {
+    "day": "2024-09-21",
     "version": "0.1.0",
     "downloads": 2
   },
   {
-    "day": "2024-09-21",
-    "version": "0.2.2",
-    "downloads": 2
-  },
-  {
-    "day": "2024-09-21",
-    "version": "0.2.1",
-    "downloads": 2
-  },
-  {
     "day": "2024-09-20",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 1
   },
   {
     "day": "2024-09-20",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 1
   },
   {
@@ -7051,12 +7066,12 @@
   },
   {
     "day": "2024-09-18",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 2
   },
   {
     "day": "2024-09-18",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -7086,27 +7101,27 @@
   },
   {
     "day": "2024-09-14",
+    "version": "0.2.2",
+    "downloads": 6
+  },
+  {
+    "day": "2024-09-14",
+    "version": "0.1.0",
+    "downloads": 6
+  },
+  {
+    "day": "2024-09-14",
     "version": "0.2.1",
     "downloads": 6
   },
   {
-    "day": "2024-09-14",
-    "version": "0.1.0",
-    "downloads": 6
-  },
-  {
-    "day": "2024-09-14",
-    "version": "0.2.2",
-    "downloads": 6
-  },
-  {
     "day": "2024-09-13",
-    "version": "0.1.0",
+    "version": "0.2.2",
     "downloads": 4
   },
   {
     "day": "2024-09-13",
-    "version": "0.2.2",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -7121,12 +7136,12 @@
   },
   {
     "day": "2024-09-12",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "downloads": 5
   },
   {
     "day": "2024-09-12",
-    "version": "0.2.2",
+    "version": "0.2.1",
     "downloads": 5
   },
   {
@@ -7241,12 +7256,12 @@
   },
   {
     "day": "2024-08-31",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 3
   },
   {
     "day": "2024-08-31",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 3
   },
   {
@@ -7336,12 +7351,12 @@
   },
   {
     "day": "2024-08-23",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 2
   },
   {
     "day": "2024-08-23",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 2
   },
   {
@@ -7351,12 +7366,12 @@
   },
   {
     "day": "2024-08-22",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
     "day": "2024-08-22",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
@@ -7406,12 +7421,12 @@
   },
   {
     "day": "2024-08-18",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 5
   },
   {
     "day": "2024-08-18",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 5
   },
   {
@@ -7421,12 +7436,12 @@
   },
   {
     "day": "2024-08-17",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 4
   },
   {
     "day": "2024-08-17",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 4
   },
   {
@@ -7526,12 +7541,12 @@
   },
   {
     "day": "2024-08-08",
-    "version": "0.1.0",
+    "version": "0.2.1",
     "downloads": 11
   },
   {
     "day": "2024-08-08",
-    "version": "0.2.1",
+    "version": "0.1.0",
     "downloads": 11
   },
   {
