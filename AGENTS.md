@@ -391,6 +391,12 @@ Python dependencies:
 
 ## Common Tasks for Agents
 
+### Keep shared content in sync
+
+When editing content that appears on more than one page, check the corresponding homepage section in `hugo.toml`, the résumé in `content/resume.md`, and the public summaries in `static/llms.txt` and `static/llm.txt`. Update each relevant entry in the same change so facts and links stay current.
+
+For talk additions, edits, and removals, update `[[params.talks]]` in `hugo.toml` and the Talks section in all three other files. Keep titles, events, years, locations, and roles consistent. Preserve useful links to session pages and recordings. Verify the homepage, `/resume/`, `/llms.txt`, and `/llm.txt` in a local Hugo build.
+
 **Add a new section to the homepage:**
 1. Create a new partial in `themes/techbend/layouts/partials/sections/my-section.html`
 2. Add corresponding params to `hugo.toml` under `[params.sections.mySection]`

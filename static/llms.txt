@@ -33,16 +33,18 @@ GenAI, MLOps, Speech, Distributed systems, Python, PyTorch, PGMQ
 
 - [PyTorch Foundation Ambassadors 2026](https://pytorch.org/blog/meet-the-2026-pytorch-foundation-ambassadors/): Named to the 2026–2028 cohort (Middle East)
 - [PSF Diversity and Inclusion Workgroup](https://diversity.python.org): Member
-- [TehPug](https://x.com/TehPUG): Core member. Organizes Tehran Python meetups and talks
+- [TehPug](https://tehpug.ir/fa/archive.html): Core member. Organizes Tehran Python meetups and talks
 - [PyTeach](https://pyteach.me/): Part of the team. Mentors students in different groups. PyTeach teaches Python through lessons and challenges.
 
 ## Talks
 
+- [Better Together: Cloud Native & AI](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/). Yerevan, 2026. Scalable Distributed AI, covering LLM serving with vLLM.
 - [GitHub Open Source Friday](https://www.youtube.com/watch?v=Z7OeIemikGQ): 6 November 2026. Talk on pgmq, a lightweight message queue on PostgreSQL
 - [Back to Back](https://www.youtube.com/watch?v=QY_ogGX-jfc): Yandex backend conference, Yerevan, 2026. Talk: PGMQ, a lightweight message queue
 - [PyDay Iran](https://www.pyday.ir/): Tehran, 2025. Talk: Python, the community language: past, present, PyDay
-- [TehPug](https://www.youtube.com/watch?v=2zj-rq1gG3w): Tehran, 2024. Talk: Queues with PGMQ on PostgreSQL
-- [TehPug](https://x.com/TehPUG): Tehran meetups, including pyreveal (2023)
+- [TehPug](https://tehpug.ir/en/sessions/87.html). Tehran, 2025. Open discussion on community mentoring.
+- [TehPug](https://tehpug.ir/en/sessions/85.html). Tehran, 2024. Queues with PGMQ on PostgreSQL. [Recording](https://www.youtube.com/watch?v=2zj-rq1gG3w).
+- [TehPug](https://tehpug.ir/en/sessions/81.html). Tehran, 2023. Building presentations with pyreveal.
 - 7th National Biotechnology Conference: youngest speaker, 2011
 
 ## Certificates and badges
