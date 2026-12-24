@@ -1,9 +1,9 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-22T13:10:45.051068+00:00",
+  "updated_at": "2026-12-24T12:56:47.887719+00:00",
   "profile": {
     "public_repos": 137,
-    "followers": 270,
+    "followers": 269,
     "following": 392,
     "created_at": "2014-12-15T16:59:17Z",
     "avatar_url": "https://avatars.githubusercontent.com/u/10198108?v=4",
@@ -11,7 +11,7 @@
     "contributions_last_year": 4
   },
   "repo_count": 6,
-  "total_stars": 100171,
+  "total_stars": 100082,
   "repos": [
     {
       "name": "pgmq",
@@ -20,15 +20,15 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5460,
+      "stargazers_count": 5463,
       "forks_count": 152,
-      "open_issues_count": 32,
+      "open_issues_count": 33,
       "topics": [
         "message-queue"
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-22T09:40:04Z",
+      "updated_at": "2026-12-24T07:48:09Z",
       "archived": false,
       "fork": false
     },
@@ -39,13 +39,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 76930,
-      "forks_count": 36126,
-      "open_issues_count": 9150,
+      "stargazers_count": 76830,
+      "forks_count": 36103,
+      "open_issues_count": 9166,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-22T13:10:37Z",
+      "updated_at": "2026-12-24T12:54:46Z",
       "archived": false,
       "fork": false
     },
@@ -56,9 +56,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 13995,
-      "forks_count": 1726,
-      "open_issues_count": 108,
+      "stargazers_count": 14004,
+      "forks_count": 1713,
+      "open_issues_count": 109,
       "topics": [
         "ai",
         "assistant",
@@ -72,7 +72,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-22T11:53:40Z",
+      "updated_at": "2026-12-24T03:24:26Z",
       "archived": false,
       "fork": false
     },
@@ -84,7 +84,7 @@
       "description": "Open Audio Watermarking Tool",
       "language": "Python",
       "stargazers_count": 551,
-      "forks_count": 52,
+      "forks_count": 53,
       "open_issues_count": 12,
       "topics": [],
       "homepage": "",
@@ -120,9 +120,9 @@
       "html_url": "https://github.com/celery/kombu",
       "description": "Messaging library for Python.",
       "language": "Python",
-      "stargazers_count": 3160,
-      "forks_count": 1148,
-      "open_issues_count": 282,
+      "stargazers_count": 3159,
+      "forks_count": 1151,
+      "open_issues_count": 291,
       "topics": [
         "celery",
         "kombu",
@@ -138,7 +138,7 @@
       ],
       "homepage": "http://kombu.readthedocs.org/",
       "created_at": "2010-06-23T10:10:24Z",
-      "updated_at": "2026-12-22T10:05:51Z",
+      "updated_at": "2026-12-23T20:49:59Z",
       "archived": false,
       "fork": false
     }
