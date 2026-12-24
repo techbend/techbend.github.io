@@ -155,6 +155,13 @@ theme = 'techbend'
     href = 'https://pyteach.me/'
 
   [[params.talks]]
+    title = 'Scalable Distributed AI'
+    event = 'Better Together: Cloud Native & AI'
+    place = 'Yerevan'
+    year = '2026'
+    role = 'Speaker'
+    href = 'https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/'
+  [[params.talks]]
     title = 'pgmq'
     event = 'GitHub Open Source Friday'
     year = '2026'
