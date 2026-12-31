@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:23:56.684799+00:00",
+  "updated_at": "2026-12-31T13:39:55.211102+00:00",
   "public_repos": 137,
   "contributions_last_year": 4,
   "pinned_projects": [
@@ -10,15 +10,15 @@
       "html_url": "https://github.com/pgmq/pgmq",
       "description": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
       "language": "PLpgSQL",
-      "stargazers_count": 5465,
-      "forks_count": 152,
-      "open_issues_count": 34,
+      "stargazers_count": 5466,
+      "forks_count": 153,
+      "open_issues_count": 32,
       "topics": [
         "message-queue"
       ],
       "homepage": "https://pgmq.github.io/pgmq/",
       "created_at": "2023-07-24T13:49:58Z",
-      "updated_at": "2026-12-29T23:18:25Z",
+      "updated_at": "2026-12-31T13:35:40Z",
       "archived": false,
       "fork": false
     },
@@ -29,13 +29,13 @@
       "html_url": "https://github.com/python/cpython",
       "description": "The Python programming language",
       "language": "Python",
-      "stargazers_count": 77042,
-      "forks_count": 36178,
-      "open_issues_count": 9209,
+      "stargazers_count": 77064,
+      "forks_count": 36192,
+      "open_issues_count": 9253,
       "topics": [],
       "homepage": "https://www.python.org",
       "created_at": "2017-02-10T19:23:51Z",
-      "updated_at": "2026-12-30T12:38:08Z",
+      "updated_at": "2026-12-31T12:52:44Z",
       "archived": false,
       "fork": false
     },
@@ -46,9 +46,9 @@
       "html_url": "https://github.com/huggingface/speech-to-speech",
       "description": "Build voice agents with open-source models",
       "language": "Python",
-      "stargazers_count": 14031,
-      "forks_count": 1726,
-      "open_issues_count": 124,
+      "stargazers_count": 14270,
+      "forks_count": 1771,
+      "open_issues_count": 129,
       "topics": [
         "ai",
         "assistant",
@@ -62,7 +62,7 @@
       ],
       "homepage": "",
       "created_at": "2024-08-07T15:32:09Z",
-      "updated_at": "2026-12-30T12:02:32Z",
+      "updated_at": "2026-12-31T13:37:29Z",
       "archived": false,
       "fork": false
     },
@@ -111,8 +111,8 @@
       "description": "Messaging library for Python.",
       "language": "Python",
       "stargazers_count": 3160,
-      "forks_count": 1164,
-      "open_issues_count": 312,
+      "forks_count": 1166,
+      "open_issues_count": 316,
       "topics": [
         "celery",
         "kombu",
@@ -137,21 +137,21 @@
     {
       "name": "adjspecies3",
       "first_seen": "2020-06-04",
-      "total_downloads": 7107,
-      "data_points": 2065,
+      "total_downloads": 7109,
+      "data_points": 2066,
       "date_range": {
         "from": "2020-06-04",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "auto-dns",
       "first_seen": "2023-07-28",
-      "total_downloads": 8728,
-      "data_points": 1959,
+      "total_downloads": 8733,
+      "data_points": 1962,
       "date_range": {
         "from": "2023-07-28",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.1.2",
       "summary": "A DNS Python Library.",
@@ -160,31 +160,31 @@
     {
       "name": "connectiva",
       "first_seen": "2024-08-03",
-      "total_downloads": 4955,
-      "data_points": 718,
+      "total_downloads": 4959,
+      "data_points": 719,
       "date_range": {
         "from": "2024-08-03",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "devdock",
       "first_seen": "2024-05-31",
-      "total_downloads": 5275,
-      "data_points": 1337,
+      "total_downloads": 5276,
+      "data_points": 1338,
       "date_range": {
         "from": "2024-05-31",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "djangowiz",
       "first_seen": "2024-05-14",
-      "total_downloads": 7298,
-      "data_points": 1968,
+      "total_downloads": 7301,
+      "data_points": 1970,
       "date_range": {
         "from": "2024-05-14",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.2.1",
       "summary": "DjangoWiz: A simple and powerful toolkit to automate the generation of serializers, viewsets, URLs, and Docker configurations for your Django projects.",
@@ -193,91 +193,91 @@
     {
       "name": "ezkernel",
       "first_seen": "2024-03-09",
-      "total_downloads": 3098,
-      "data_points": 784,
+      "total_downloads": 3101,
+      "data_points": 785,
       "date_range": {
         "from": "2024-03-09",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "galactipedia",
       "first_seen": "2026-02-09",
-      "total_downloads": 1259,
-      "data_points": 261,
+      "total_downloads": 1262,
+      "data_points": 262,
       "date_range": {
         "from": "2026-02-09",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "heygen",
       "first_seen": "2026-09-26",
-      "total_downloads": 929,
-      "data_points": 95,
+      "total_downloads": 936,
+      "data_points": 96,
       "date_range": {
         "from": "2026-09-26",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "hotword",
       "first_seen": "2026-10-09",
-      "total_downloads": 672,
-      "data_points": 79,
+      "total_downloads": 678,
+      "data_points": 80,
       "date_range": {
         "from": "2026-10-09",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "hyper-mirror",
       "first_seen": "2026-02-13",
-      "total_downloads": 1228,
-      "data_points": 260,
+      "total_downloads": 1236,
+      "data_points": 261,
       "date_range": {
         "from": "2026-02-13",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "leanforge",
       "first_seen": "2023-08-04",
-      "total_downloads": 3186,
-      "data_points": 884,
+      "total_downloads": 3189,
+      "data_points": 885,
       "date_range": {
         "from": "2023-08-04",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "mirava",
       "first_seen": "2026-02-13",
-      "total_downloads": 2013,
-      "data_points": 428,
+      "total_downloads": 2017,
+      "data_points": 429,
       "date_range": {
         "from": "2026-02-13",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "nemosyne",
       "first_seen": "2021-06-25",
-      "total_downloads": 4901,
-      "data_points": 1418,
+      "total_downloads": 4909,
+      "data_points": 1419,
       "date_range": {
         "from": "2021-06-25",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "pgmq",
       "first_seen": "2022-09-22",
-      "total_downloads": 401768,
-      "data_points": 5489,
+      "total_downloads": 403189,
+      "data_points": 5497,
       "date_range": {
         "from": "2022-09-22",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "1.1.5",
       "summary": "Python client for the PGMQ Postgres extension.",
@@ -286,21 +286,21 @@
     {
       "name": "pgpx",
       "first_seen": "2024-10-18",
-      "total_downloads": 3868,
-      "data_points": 591,
+      "total_downloads": 3871,
+      "data_points": 592,
       "date_range": {
         "from": "2024-10-18",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "pgxm",
       "first_seen": "2025-09-21",
-      "total_downloads": 1324,
-      "data_points": 340,
+      "total_downloads": 1327,
+      "data_points": 341,
       "date_range": {
         "from": "2025-09-21",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
@@ -319,21 +319,21 @@
     {
       "name": "pyreveal",
       "first_seen": "2023-09-29",
-      "total_downloads": 6311,
-      "data_points": 1593,
+      "total_downloads": 6317,
+      "data_points": 1595,
       "date_range": {
         "from": "2023-09-29",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
       "name": "safarnama",
       "first_seen": "2025-02-26",
-      "total_downloads": 13083,
-      "data_points": 3137,
+      "total_downloads": 13090,
+      "data_points": 3140,
       "date_range": {
         "from": "2025-02-26",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.2.2",
       "summary": "Safarnama is a versatile web crawler that explores websites, cleans HTML, and uses a language model to generate summaries and tags\u2014writing its own digital story. Use it via CLI or in Python projects.",
@@ -342,11 +342,11 @@
     {
       "name": "sokhanvar",
       "first_seen": "2026-10-05",
-      "total_downloads": 657,
-      "data_points": 78,
+      "total_downloads": 662,
+      "data_points": 79,
       "date_range": {
         "from": "2026-10-05",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       }
     },
     {
@@ -427,11 +427,11 @@
     {
       "name": "pgmq",
       "first_seen": "2022-09-22",
-      "total_downloads": 401768,
-      "data_points": 5489,
+      "total_downloads": 403189,
+      "data_points": 5497,
       "date_range": {
         "from": "2022-09-22",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "1.1.5",
       "summary": "Python client for the PGMQ Postgres extension.",
@@ -453,11 +453,11 @@
     {
       "name": "safarnama",
       "first_seen": "2025-02-26",
-      "total_downloads": 13083,
-      "data_points": 3137,
+      "total_downloads": 13090,
+      "data_points": 3140,
       "date_range": {
         "from": "2025-02-26",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.2.2",
       "summary": "Safarnama is a versatile web crawler that explores websites, cleans HTML, and uses a language model to generate summaries and tags\u2014writing its own digital story. Use it via CLI or in Python projects.",
@@ -479,11 +479,11 @@
     {
       "name": "auto-dns",
       "first_seen": "2023-07-28",
-      "total_downloads": 8728,
-      "data_points": 1959,
+      "total_downloads": 8733,
+      "data_points": 1962,
       "date_range": {
         "from": "2023-07-28",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.1.2",
       "summary": "A DNS Python Library.",
@@ -492,11 +492,11 @@
     {
       "name": "djangowiz",
       "first_seen": "2024-05-14",
-      "total_downloads": 7298,
-      "data_points": 1968,
+      "total_downloads": 7301,
+      "data_points": 1970,
       "date_range": {
         "from": "2024-05-14",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "version": "0.2.1",
       "summary": "DjangoWiz: A simple and powerful toolkit to automate the generation of serializers, viewsets, URLs, and Docker configurations for your Django projects.",
