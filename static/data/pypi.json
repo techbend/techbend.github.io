@@ -1,56 +1,56 @@
 {
   "username": "tavallaie",
-  "updated_at": "2026-12-31T13:39:46.865183+00:00",
+  "updated_at": "2027-01-01T14:09:59.109610+00:00",
   "package_count": 27,
   "packages": [
     {
       "name": "adjspecies3",
       "first_seen": "2020-06-04",
-      "total_downloads": 7109,
-      "data_points": 2066,
+      "total_downloads": 7111,
+      "data_points": 2067,
       "date_range": {
         "from": "2020-06-04",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "auto-dns",
       "first_seen": "2023-07-28",
-      "total_downloads": 8733,
-      "data_points": 1962,
+      "total_downloads": 8736,
+      "data_points": 1964,
       "date_range": {
         "from": "2023-07-28",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "connectiva",
       "first_seen": "2024-08-03",
-      "total_downloads": 4959,
-      "data_points": 719,
+      "total_downloads": 4960,
+      "data_points": 720,
       "date_range": {
         "from": "2024-08-03",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "devdock",
       "first_seen": "2024-05-31",
-      "total_downloads": 5276,
-      "data_points": 1338,
+      "total_downloads": 5280,
+      "data_points": 1339,
       "date_range": {
         "from": "2024-05-31",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "djangowiz",
       "first_seen": "2024-05-14",
-      "total_downloads": 7301,
-      "data_points": 1970,
+      "total_downloads": 7303,
+      "data_points": 1971,
       "date_range": {
         "from": "2024-05-14",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
@@ -66,61 +66,61 @@
     {
       "name": "galactipedia",
       "first_seen": "2026-02-09",
-      "total_downloads": 1262,
-      "data_points": 262,
+      "total_downloads": 1263,
+      "data_points": 263,
       "date_range": {
         "from": "2026-02-09",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "heygen",
       "first_seen": "2026-09-26",
-      "total_downloads": 936,
-      "data_points": 96,
+      "total_downloads": 941,
+      "data_points": 97,
       "date_range": {
         "from": "2026-09-26",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "hotword",
       "first_seen": "2026-10-09",
-      "total_downloads": 678,
-      "data_points": 80,
+      "total_downloads": 679,
+      "data_points": 81,
       "date_range": {
         "from": "2026-10-09",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "hyper-mirror",
       "first_seen": "2026-02-13",
-      "total_downloads": 1236,
-      "data_points": 261,
+      "total_downloads": 1237,
+      "data_points": 262,
       "date_range": {
         "from": "2026-02-13",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "leanforge",
       "first_seen": "2023-08-04",
-      "total_downloads": 3189,
-      "data_points": 885,
+      "total_downloads": 3193,
+      "data_points": 886,
       "date_range": {
         "from": "2023-08-04",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "mirava",
       "first_seen": "2026-02-13",
-      "total_downloads": 2017,
-      "data_points": 429,
+      "total_downloads": 2019,
+      "data_points": 430,
       "date_range": {
         "from": "2026-02-13",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
@@ -136,31 +136,31 @@
     {
       "name": "pgmq",
       "first_seen": "2022-09-22",
-      "total_downloads": 403189,
-      "data_points": 5497,
+      "total_downloads": 404361,
+      "data_points": 5513,
       "date_range": {
         "from": "2022-09-22",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "pgpx",
       "first_seen": "2024-10-18",
-      "total_downloads": 3871,
-      "data_points": 592,
+      "total_downloads": 3878,
+      "data_points": 593,
       "date_range": {
         "from": "2024-10-18",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "pgxm",
       "first_seen": "2025-09-21",
-      "total_downloads": 1327,
-      "data_points": 341,
+      "total_downloads": 1336,
+      "data_points": 342,
       "date_range": {
         "from": "2025-09-21",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
@@ -176,31 +176,31 @@
     {
       "name": "pyreveal",
       "first_seen": "2023-09-29",
-      "total_downloads": 6317,
-      "data_points": 1595,
+      "total_downloads": 6324,
+      "data_points": 1596,
       "date_range": {
         "from": "2023-09-29",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "safarnama",
       "first_seen": "2025-02-26",
-      "total_downloads": 13090,
-      "data_points": 3140,
+      "total_downloads": 13095,
+      "data_points": 3141,
       "date_range": {
         "from": "2025-02-26",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
       "name": "sokhanvar",
       "first_seen": "2026-10-05",
-      "total_downloads": 662,
-      "data_points": 79,
+      "total_downloads": 667,
+      "data_points": 80,
       "date_range": {
         "from": "2026-10-05",
-        "to": "2026-12-30"
+        "to": "2026-12-31"
       }
     },
     {
